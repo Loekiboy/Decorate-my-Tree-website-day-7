@@ -9,6 +9,11 @@ body {
     font-size: min(18px);
     padding: 16px;
     min-height: 100vh;
+    background-image: url("assets/overlay-bg.svg");
+    background-repeat: repeat;
+    background-size: auto;
+    display: flex;
+    flex-direction: column;
 }
 
 #tree {
@@ -23,8 +28,17 @@ body {
     height: auto;
 }
 
+#treeImage,
+.gift,
+#picker img,
+#readGift {
+    image-rendering: pixelated;
+}
+
 #tree.placing {
+    border-radius: 16px;
     outline: 3px dashed gold;
+    cursor: crosshair;
 }
 
 .outline {
@@ -80,4 +94,9 @@ body {
 #picker input:checked + img {
     border-color: rgb(215, 31, 21);
     background: #e5f3e9;
+}
+
+#footer {
+    margin-top: auto;
+    width: 100%;
 }
