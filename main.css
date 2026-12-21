@@ -1,0 +1,58 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Gravitas+One&family=Unbounded:wght@200..900&display=swap');
+
+body {
+    background: #0d1b2e;
+    color: white;
+    text-align: center;
+    font-family: 'Unbounded', cursive;
+    font-size: min(18px);
+    padding: 16px;
+    min-height: 100vh;
+}
+
+#tree {
+    position: relative;
+    width: fit-content;
+    margin: 16px auto;
+}
+ 
+#treeImage {
+    display: block;
+    width: 300px;
+    max-width: 80vw;
+    height: auto;
+}
+
+#tree.placing {
+    outline: 3px dashed gold;
+}
+
+.outline {
+    background: transparent;
+    color: inherit;
+}
+
+.gift {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+
+#hangButton {
+    display: block;
+    margin: 16px auto;
+    padding: 8px 16px;
+    background-color: gold;
+    color: #0d1b2e;
+    border: none;
+    border-radius: 10px;
+}
+ 
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+ 
+#tree.placing .gift {
+    pointer-events: none;
+}
